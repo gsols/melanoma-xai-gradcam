@@ -138,8 +138,8 @@ def run_pipeline(image_path, save_path="gradcam_output.png"):
 
 # ── 7. DEMO — download a sample skin lesion image and run ───────────────────
 if __name__ == "__main__":
-    sample_path = "/home/claude/sample_lesion.jpg"
+    sample_path = "sample.png"
     print("Using synthetic skin lesion image for demo...")
 
-    output = run_pipeline(sample_path, save_path="/mnt/user-data/outputs/gradcam_output.png")
+    output = run_pipeline(sample_path, save_path="gradcam_output.png")
     print("Done!")
